@@ -1,0 +1,6 @@
+{
+  "name": "dadu24#7",
+  "description": "Premium Food & Service delivery platform with an immersive Foodpanda-like user interface, direct ordering with Cash on Delivery, user profile management with smart address-reusing, live order tracking, push notifications, and a highly customizable, real-time Admin Panel featuring business analytics and instant toggle availability switches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
